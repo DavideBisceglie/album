@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Io Boh</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Io Boh</h1>
+
+    <pre>
+<strong>(STROFA 1, 64 BARRE)</strong>
+Quante storie che ho vissuto
+Quante droghe che assumo
+Questo è il mio tributo
+A chi di parole è a digiuno
+Con te io non discuto
+Sembra che parli al muro
+Non ho bisogno di nessuno
+E preferisco diventare cieco, piuttosto che chiedere aiuto
+Questa ipocrisia mi circonda dappertutto
+Credo di non avere più nulla da dire, a questo punto
+Sono una pietra quando vedo il telegiornale
+Ragazzine stuprate
+Bande criminali organizzate
+Abusivi nei centri sociali
+O centri sociali abusivi
+Omicidi per le strade
+Proteste per l’ambiente
+Ma a noi chi ci protegge?
+Io rispondo “boh” a chi mi chiede se voglio fare il rapper
+Perché mi piace scrivere e parlare come un gangster
+Anche se vado a dormire alle undici con la sveglia alle sette
+Ho il coprifuoco a mezzanotte quando esco la sera
+Ho scritto nella mia bio “dai la cera, togli la cera”
+Non so cosa significhi, ma almeno rende l’idea
+Imparo dalle mie azioni, nel senso che mi autoinvesto
+Donare il sangue, solo per mandare una parte di me nei corpi degli altri
+Probabilmente saranno gli unici aghi a toccarmi
+Perché vorrei superare almeno la soglia dei trent’anni
+Non voglio sparire dalla scena come ha fatto Sangiovanni
+Ma chi vorrebbe essere nei miei panni
+Nei film ho sempre tifato per i tiranni
+Speravo che il buono subisse più danni 
+Ho paura dei ragni
+E mi viene da vomitare quando vedo gli scarafaggi
+Immagino di vivere in un documentario 
+Lo farò volentieri per aumentare il mio conto bancario 
+Gli unici miei interessi sono nell’ambito pecuniario
+Perché il mio obiettivo è essere un multiproprietario
+Per diventare multimilionario 
+E successivamente anche multimiliardario 
+Non prendo niente sul serio
+Anche se quando scrivo faccio sul serio 
+Entro nel locale con la macchina
+Indosso una maschera
+E ho il cuore di plastica
+Al posto un Richard Mille
+Ribalto le pupille
+Ho detto troppe balle
+Presi la biro
+Ricordo quel bigliettino
+Scritto sul cartoncino
+Te l’ho dato piegato con dentro un cuoricino
+Tu l’avrai strappato o bruciato nel camino
+E sei tornata dal tuo tipo
+Per questo non mi fido
+Di chi fa troppo il figo
+Quindi ancora un tiro
+Cazzo non mi è salito
+Non mi sento capito
+E mi puntano il dito
+Tu non ti intromettere
+Da me non puoi pretendere
+Perchè sto cercando di smettere
+Io rispondo “boh” a chi mi chiede se voglio fare il rapper
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

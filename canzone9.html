@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Espresso Martini</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Espresso Martini</h1>
+
+    <pre>
+<strong>(STROFA 1, 67 BARRE)</strong>
+Non sai quanto fa male
+Guardarti e pensare
+Che non ti potrei mai avere
+Anche se da parte tua c’è solo indifferenza
+Dalla mia c’è tanta sofferenza
+L’unica sostanza che mi dà dipendenza
+Dopo tre ore non riesco a restare senza
+Non sono geloso, ma se ti vedo con un altro
+lo stringo più forte che posso con il mio arto
+Ma siamo abituati a vedere tutt’altro
+Se mi sta antipatico magari li auguro un infarto
+Grido “Uccidete questo bastardo”
+Ma nei tuoi occhi mi ci incanto
+Perché la solitudine fa più male di un parto
+Non è mai troppo tardi e io ti aspetto
+Sarò sempre in tempo
+Anche se mi dissi che ero un cesso
+E ora sto pianificando il mio decesso
+Su molti non fa effetto
+Ma io cercavo solo affetto
+Spero di averti sempre vicino
+Durante tutto il mio cammino
+Anche se tu mi odi e io ti ammiro
+Ma posso dire di aver gioito
+Quando ho pensato al tuo nuovo fidanzato ucciso
+Accoltellato al dì fuori del suo campo visivo
+Spalmerei nel suo corpo la benzina del motorino
+E lo darei fuoco con un accendino
+Mentre usciva per cercare il suo barboncino
+Stranamente proprio il cane che ho rapito
+E se lo rivuoi, chiedo 10mila euro per il ritiro
+La faccia del tuo ragazzo è quella di un rimbambito
+Piuttosto che sentirlo parlare mi toglierei l’udito
+Se lo incontro per strada lo colpisco col ferro da stiro
+lo trascinerei al muro tirandolo per i capelli
+E con un pugno li farei cadere tutti i denti
+Mentre vengo ripreso dai residenti
+“C’è un pazzo qui fuori, è in crisi di nervi!”
+Tu e il tuo tipo siete come Arianna e Bacco
+Ci becchiamo in giro e vi mostrerei il pacco
+il tuo ragazzo verrebbe morso dal mio pastore cecoslovacco
+Direi “Cazzo, questo morde solo quando sente del tabacco!”
+Poi piscerebbe sulla tua scarpa con il tacco
+Forse si sta già sentendo con un’altra quel vigliacco
+Io invece ti promisi che sarei rimasto al tuo fianco
+Ma non faccio altro che pensare
+A quel no quando ti ho chiesto se volevamo riprovare
+Ma tu non mi volevi neanche ascoltare
+Adesso sto organizzando il mio funerale
+Nel frattempo il mio cane continua ad abbaiare
+Dopo aver morso i coglioni di quell’asociale
+Che con te ha una differenza abissale
+Mi ero promesso che con te sarebbe stata la mia prima volta
+E se menti a te stesso, la tristezza è molta
+Anche se poi la mia vita si è stravolta
+Io comunque mi sono dato la colpa
+Ho imparato a tenerlo per me
+Ma credo che non saprei stare senza di te
+Ho comprato l’annuario soltanto per vederti
+Nonostante già sapevo che non avrei potuto averti
+<mark data-expl="I Sangue Misto sono stati un gruppo hip hop italiano formatosi a Bologna nel 1992 e scioltosi nel 1995. Il gruppo era formato da Deda, Neffa e DJ Gruff, tre dei rapper e beatmaker più importanti della golden age del rap italiano. I vinili dei Sangue Misto sono rari principalmente a causa della bassa tiratura originale dell'album e della disponibilità limitata dei vinili in circolazione, fattori che rendono il disco molto ricercato dai collezionisti">Perché sei più rara di un vinile dei Sangue Misto</mark>
+Mi trovi sprovvisto 
+E quindi mi rattristo
+Tra poco non esisto
+Ti ho bloccata anche nei sogni
+Mi serve una pausa, guido un camion
+E al bivio vado dritto
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

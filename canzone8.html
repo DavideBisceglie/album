@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>La Farmacista</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>La Farmacista</h1>
+
+    <pre>
+<strong>(STROFA 1, 86 BARRE)</strong>
+Accendo una Marlboro
+Red come il fuoco
+Io che potrei nuotare dell’oro
+Ma arriva un’altra chiamata che ignoro 
+Prendo un fucile e mi traforo 
+Ti regalo un usignolo
+Tu mi dici stai da solo
+<mark data-expl="È una vita che ti aspetto è il secondo romanzo pubblicato da Fabio Volo, nel 2003">Una vita che ti aspetto come Volo</mark>
+Qui non c’è niente di buono
+Quindi niente di nuovo
+Ma io non scendo mai dal trono
+Quando scrivo non ragiono
+Quando canto stono
+Ho voglia di parlare
+Al posto di cantare
+Costruisco un astronave 
+<mark data-expl="Daiv fa riferimento all'Orlando Furioso di Ariosto: La follia di Orlando a causa del tradimento di Angelica ha sottratto il paladino alla guerra contro i Mori e il suo ritorno alla normalità è necessario affinché dia il suo decisivo contributo alla battaglia, ragion per cui Astolfo viene incaricato da Dio di recarsi sulla Luna">Per mandarti sulla luna a recuperare 
+Il senno che ho perso quando ti ho visto volare</mark> 
+Dico ti amo in tutte le lingue del mondo
+Poi mi vergogno
+Perchè non ne ho bisogno
+E infatti mi rassegno
+Vivo in un sogno
+E tu eri di troppo
+Come un giocattolo rotto
+Ho ancora il tuo succhiotto
+Che mi illumina il collo
+Quello sarà il punto dove infilzerò il coltello
+O dove spegnerò l’ultimo spinello
+Mi addormento e spero mi portino al macello
+Avevo detto che non sarei mai stato brillo
+Dopo questa mi muovo come un birillo
+Sono magro come uno spillo
+Penso solo a te
+<mark data-expl="VVS Cartier è un pezzo dell'album Santana Money Gang di Sfera Ebbasta e Shiva del 2025">Quando ascolto VVS Cartier</mark>
+Io ti auguro ogni bene di questo mondo
+Anche se rimarrò solo mentre affondo
+<mark data-expl="Daiv nei suoi pezzi ci ha abituato ad essere uno con una parola negativa per tutti invece qui si sorprende di se stesso della profondità con la quale ha scritto questo testo">Non sapevo in fondo
+Di essere così profondo
+E infatti mi confondo
+Con la mia parte da iracondo</mark>
+Ma solo a pensarti sprofondo
+E vado a terra come il girotondo
+<mark data-expl="Un attosecondo è un miliardesimo di un miliardesimo di secondo">Per rivederti non aspetterei un attosecondo</mark>
+Di droghe mi circondo
+Mi rendono un balordo
+Che cammina solo sul bordo
+Con il mio sorriso storto
+Perchè sono un bastardo 
+E pure un codardo
+Uno che non merita neanche uno sguardo
+Sono un bugiardo di mestiere
+Mi capita di ricadere
+Nel freddo di queste sere
+Mi butto in un cratere
+Mentre leggo Il Canzoniere
+Sono il top cannoniere
+Nel senso che fumo troppe canne, brigadiere
+Qualcosa mi dice che sto tagliando il traguardo
+Ma anche in quel caso arriverei in ritardo
+Lo taglio col taglierino 
+Ma il premio è il mio declino
+Sta già scritto il mio destino
+Tra una canna e un accendino
+Le mie lacrime fanno un lago nel cuscino
+<mark data-expl="Daiv ci racconta un episodio della sua adolescenza di quando portava il fumo sotto il seggiolino della bicicletta e di come si sentiva importante dopo averlo fatto">Sono solo un ragazzino
+Che porta l’erba in bici nascosta nel seggiolino
+E mi sentivo il Padrino
+Bob De Niro e Al Pacino</mark>
+Con il mignolino
+Ci avevo giurato
+Su di noi avevo puntato
+Ed ho pure festeggiato
+Con la testa sono già andato
+Mi sono auto esiliato
+Faccio finta di averti dimenticato
+Rispondo chi? Quando mi chiedono di te
+Sono sempre più sporco dopo che mi pulisco
+Vado in disco
+Poi svanisco
+E gioisco
+Se fallisco
+Adesso ho solo l’egoismo
+Io resisto
+E poi ci ricasco
+Ma se ti penso io rinasco
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

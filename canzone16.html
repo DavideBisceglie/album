@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Baci E Abbracci</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Baci E Abbracci</h1>
+
+    <pre>
+<strong>(STROFA 1, 32 BARRE)</strong>
+Conosco chi insegue il successo ostinato
+Come se in un certo senso fosse stato obbligato
+Il successo è spesso desiderio malato
+Se fai ciò che ti pare, non c’è nulla di sbagliato
+Ho un blocco che mi ferma
+Se non lo penso lo dico
+Se non lo dico lo penso
+Giro con una ragazza, ci teniamo per il braccio
+Con l’altra mano io mi tocco il pacco
+Se mi dovessero vedere, oh no, che imbarazzo!
+Si attaccano a tutto e mai al cazzo
+Rinnego il giorno del mio battesimo
+Mi han lavato la testa ma non il cervello
+Sputo merda anche su chi mi chiama fratello
+È più facile perdere la testa che trovare un senso
+Più facile cambiare amici che cambiare se stesso
+Voglio diventare famoso solo per farmi dissare da Anna Pepe
+Mentre spero nel fallimento di Patrizia Pepe
+Arriverà il mio tempo, non quello delle mele
+<mark data-expl="In questo verso Daiv non esprime una posizione reale, ma utilizza un’esagerazione provocatoria per mostrare quanto facilmente un singolo fraintendimento possa trasformarsi in uno scandalo pubblico. Il riferimento è funzionale al messaggio della canzone: evidenziare come, nel mondo della musica e dei social, anche parole non letterali possano compromettere una carriera semplicemente per come vengono percepite, più che per ciò che intendono davvero">Sempre che non finisco in una puntata delle Iene
+(“Il noto rapper Daiv supporta Israele?”)
+Solo perché in questa canzone dico
+“Continuate il genocidio”</mark>
+Piove, quindi prendo una pizza a domicilio
+Nel frattempo a quarant’anni si lavora ancora in tirocinio
+C’è un cadavere nascosto in questo condominio
+Come nelle trasmissioni è nascosto il par condicio
+Quando morirò non mi aspetto lacrime
+Ma solo fuochi d’artificio
+Litigo sempre con il mio vicino
+Perché quando stende gocciola l’acqua nel mio giardino
+Un giorno salgo, lo accoltello e brucio il corpo nel camino
+
+<strong>(RITORNELLO)</strong>
+Non riusciamo a fare a meno di fumare e masturbarci
+Quando abbiamo un po’ di tempo utile per distrarci
+Cerchiamo di sopravvivere con i soliti stracci
+Ma qui va tutto bene e ti mando baci e abbracci
+
+<strong>(STROFA 2, 32 BARRE)</strong>
+Mi ero promesso di non iniziare mai a fumare
+Perché vedevo mia nonna ogni giorno peggiorare
+Si alzava da tavola anche quando dovevamo mangiare
+Dire “sì” è più facile perché nessuno può capirci
+Anche quando ti chiedono “come stai?” per conoscerci
+Quando guardo una ragazza penso solo a scoparci
+Ma se la vedo con un altro voglio solo accoltellarmi
+Possiedo una pistola senza porto d’armi
+Per rendere illegale anche l’atto di spararmi
+So che qualcuno sta ancora a sperarci
+A sentire la notizia: “Ultim’ora, Daiv ha deciso di lasciarci!”
+Continua a volere soldi questo senzatetto che ho davanti
+Come fossi un dipendente della Monte dei Paschi
+Sarebbe troppo bello dire che sia stata una passeggiata
+Ma io sono qui che vesto Balenciaga
+E mi masturbo sui videoclip delle canzoni di Clara
+Ripenso a prima, mi guardo ora come Capo Plaza
+Solo che io non faccio rapine con il balaclava
+E i miei hater li manderei nella cloaca
+Sento da solo il mio gelo
+E quando scrivo sono vero
+Mi guardo allo specchio e non so chi vedo
+Forse l’ennesimo che ha perso il credo
+Racconto i miei sentimenti
+Anche se a volte mi sorprendo di averli
+In queste rime fatico a trattenerli
+Sento pazzi che ci chiamano pagliacci
+Dicono “oh ma da quanto tempo spacci?”
+Poi vorrebbero copiarci
+Tu non provarci
+Io contro tutti come Fantozzi
+Ma vi comando a bacchetta come fantocci
+
+<strong>(RITORNELLO)</strong>
+Questo cellulare crea sempre un pretesto per odiarci
+Viviamo una realtà parallela come quando stiamo per ubriacarci
+Abbiamo dimenticato come fare ad annoiarci
+Ma qui va tutto bene e ti mando baci e abbracci
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

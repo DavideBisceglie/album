@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Luna Piena (OUTRO)</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Luna Piena (OUTRO)</h1>
+
+    <pre>
+<strong>(STROFA 1, 64 BARRE)</strong>
+La scuola passava più veloce quando ti scrivevo
+Pensavo che finalmente avevo trovato l’amore vero
+Io non tengo dinero
+Ma ho già prenotato una tomba al cimitero
+Spero che questo periodo sarà passeggero
+Anche se mi stressa e compromette il mio pensiero
+Con me stesso sono severo
+E mai veramente sincero
+Voglio togliere il velo
+Ci scriviamo fino all’una
+Io che puntavo alla luna 
+<mark data-expl="Tintarella di luna è un brano musicale scritto da Franco Migliacci e composto da Bruno De Filippi, pubblicato il 9 settembre del 1959 dalla cantante italiana Mina sul singolo Tintarella di luna/Mai e inserita l'anno successivo nell'album di debutto che porta lo stesso titolo. Candida (CD-1) è una varietà di cannabis terapeutica molto speciale. È famosa per il contenuto elevato di CBD, i livelli di THC molto bassi, e per i suoi particolari effetti non psicoattivi. Questa barra di Daiv è molto coerente con il suo personaggio:
+Lei → pura / luminosa
+Lui → autodistruttivo / tossico
+In due barre ha raccontato un’intera relazione.">Se c’è la luna piena tu diventi candida
+Se c’è la luna piena io assumo della candida</mark>
+Fuori grandina
+<mark data-expl="Il celebre cuore freddo di cioccolato alla fine del cono è una caratteristica distintiva e iconica di tutti i Cornetti Algida">Ho il cuore freddo come dentro al Cornetto Algida</mark>
+Girala e accendila
+Io vivo d’inerzia, non di rendita
+Punto tutto sulla mia perdita
+E non mi aspetto una vincita
+Ti guardavo mentre dormivi 
+Vedevo tutti i tuoi sospiri
+<mark data-expl="La puff kiwi si riferisce principalmente a un tipo di sigaretta elettronica usa e getta prodotta dal marchio italiano Kiwi Vapor. Nel gergo comune, il termine puff viene utilizzato per indicare le e-cig monouso, spesso classificate in base al numero di tiri (puff) che possono erogare">Sembrava li fumassi come una kiwi</mark>
+Mentre pensavo ai nostri destini
+Ora fumo robe che sanno di vernici 
+Anche se non colorano i miei giorni grigi
+Io non voglio una Ferrari o una Lamborghini
+Ma rendere orgoglioso chi da piccolo mi lavava i vestiti
+Voglio sentire le parole “mio figlio ce l’ha fatta”
+Quando avrò il mondo in tasca
+Perché la vita senza te equivale a una minaccia
+Vorrei solo averti tra le mie braccia
+Ho scritto questa traccia
+Dopo una giornataccia
+Non c’è neanche una parolaccia
+Mi guardo allo specchio 
+Sembra che mi confesso
+Vorrei vedere il successo
+Attraverso il mio riflesso
+Mi sento un po’ represso
+Come sotto processo
+Neanche su me stesso
+Ho il pieno possesso
+Ci penso spesso
+Alle cose che ho trasmesso
+<mark data-expl="Daiv ci parla anche della sua ludopatia dalla quale oggi è uscito">A tutti i soldi che ho scommesso</mark>
+A tutto quello che ho promesso
+Quando andavo in eccesso
+Vedo un branco di pelle senza plesso
+Io fumavo il male
+E giravo per le strade
+<mark data-expl="Daiv racconta di quando tornava a casa la sera delle sue bugie per giustificare la puzza di fumo e di alcol nei vestiti e il fatto di non avere interessi e ambizioni per se stesso e per il futuro">Quando tornavo e puzzavo di canna
+Le bugie che andavo a raccontare
+Solo per giustificare
+La mancanza di sogni da realizzare
+E le mie zero passioni da coltivare</mark>
+Questo rap mi ha salvato
+Ma anche condannato
+Io ho sempre criticato
+Chi si vende come al mercato
+Come se mi fossi dimenticato
+Di chi è rimasto e chi è andato
+Farò pure cagare ma almeno ci ho provato
+Chiudo questo album come se chiudessi un trattato
+Che sancisce la fine della pace in questo mondo abbandonato
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

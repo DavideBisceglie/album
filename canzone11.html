@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Niente di Eccezionale</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Niente di Eccezionale</h1>
+
+    <pre>
+<strong>(STROFA 1, 64 BARRE)</strong>
+Dici che vuoi cambiare direzione
+Va bene, vedi di andare a fanculo
+Sono favorevole all’ampliamento della prostituzione
+Ora per masturbaci dobbiamo avere il certificato di erezione
+Non basta essere cresciuti con sani principi di educazione
+Ho sempre fatto la confessione 
+Perché credo fortemente nella resurrezione 
+Io in questa società ci vedo solo malcontento
+Tipo, ad andare in stazione di notte io mi spavento
+In chiesa bruciano la Maria al posto dell’incenso
+Io sono il bersaglio del mio stesso rapimento
+Sono il tipo, che se andrebbe in TV, uscirebbe l’uccello
+E ve lo farei fumare come uno spinello
+Solo che il mio non parla come Portobello
+Mi fermo sempre in strada se vedo un fuocherello
+<mark data-expl="Citazione a King del Rap di Marracash, dell'omonimo album del 2011 dove il rapper siciliano dice: Ho visto la tua tipa,
+che bella,
+Tanto di cappello,
+vorrei darle tanto di cappella.">Niente da dire, tanto di cappello
+Ma vi mostrerei il pacco con tanto di cappella</mark>
+Prego per l’imminente fine di Giucas Casella
+La mia futura moglie sarà zitella
+Perchè mi ammazzerò con una balestra
+Oppure farò un frontale con l’auto di Fabio Caressa
+Sento già le imprecazioni
+Di chi dice che non posso esprimere certe opinioni
+Ma io ho venduto i libri e ho comprato da bere
+Ho una sostanza che non conosco che scorre nelle vene 
+Mi servirebbe un iniezione di bontà 
+Perché non ho mai detto a nessuno ti voglio bene
+Non ho una spalla su cui piangere
+Ma ne offro due a chi non sa reggere
+È più facile mentire che dire “sto male”
+Più facile sembrare forte che farsi aiutare
+Sono un robot ho emozioni solo a metà
+<mark data-expl="Frase tatuata su alcuni corpi esposti nel museo di anatomia Lombroso di Torino">Piango e sospiro la mia perduta libertà</mark>
+Non conosco amico che non mi abbandonerà 
+E rimarrò solo con la mia acidità 
+Ma tu scadi di domenica come i saldi di Poltrone e Sofà 
+Se mi accoltelli non soffro perché sono un entità 
+Subisco dolore solo in caso di sobrietà 
+Metto la freccia ma sbaglio strada finisco fuori città
+Perchè sono un cazzo di DSA
+C’è l’ho tramandato nel DNA
+A scuola non avevo neanche il sostegno perché ci hanno rinunciato
+“Ma questo è troppo ritardato!”
+“Migliorerai negli anni” ma io sono peggiorato
+Sono un’analfabeta non so ne leggere ne scrivere
+La mia roba non è originale
+Perchè la scrive l’intelligenza artificiale
+La mia però è demenza artigianale
+Sentire le mie barre è una tortura medievale
+Questa canzone fa vomitare
+Come assistere ad una pera anale
+Infatti non è niente di eccezionale
+Anche se mi fa stare male
+Non mi farò condizionare
+Ho altro a cui pensare
+<mark data-expl="Queste barre si basano su un gioco di parole la prima Mole si riferisce alla Mole Antonelliana simbolo di Torino, mentre la seconda mole è usata come misura per indicare una quantità enorme di fumo consumato creando un contrasto iperbolico tra il monumento iconico e l'uso gergale del termine">Con la mia musica illumino la Mole
+Non chiedere quanto fumo, mi fumo una mole</mark>
+Ho aumentato la dose
+Qualcuno prima o poi ci muore
+Io non ricordo il mio nome
+Voi siete la mia prole
+<mark data-expl="Le Sacre Scuole furono un gruppo rap italiano formatosi alla fine degli anni '90, considerato una delle formazioni più influenti della scena Hip-Hop milanese e precursore di artisti di grande successo. Il gruppo era composto da: Guè (all'epoca conosciuto come Il Guercio), Jake La Furia e Dargen D'Amico">Mi ispiravo alle Sacre Scuole</mark>
+Non uso le parole
+Passo dritto alle pistole
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

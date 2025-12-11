@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Vade Retro</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Vade Retro</h1>
+
+    <pre>
+<strong>(STROFA 1, 64 BARRE)</strong>
+Io non sopporto questa scena
+Brava solo a dire “Daiv, arretra”
+Quando racconto i fatti miei sembra che parli ad una pietra
+Quindi ho imparato a parlare con chi merita
+Voglio andare in Sudamerica
+Per la figa stratosferica
+Un’azione chimerica
+Ammetto di essere un po’ misogino 
+Perchè mi manca la metà come un androgino
+Non ho ripercussioni 
+Tipo quando ho iniettato nei coglioni
+Un veleno che ha sterminato gli spermatozoi 
+Scrivo di notte perché non passa
+Accendo il phon e sono in vasca
+Ho due siga e tre canne in tasca
+E zero euro in banca
+C’è qualcosa che mi manca
+Non voglio una tipa che canta
+Piuttosto una senza tanga
+Durante tutto il tragitto
+Me ne sono stato zitto
+Scappo dal luogo del delitto
+Mi interessa solo il profitto
+Mi ci butto a capofitto
+Di scrivere un altro album sono in procinto
+Anche se ho creato qualche conflitto
+Utero in affitto?
+Allora sì allo sfratto!
+Prendo atto
+Mi faccio un autoritratto
+Che mi rappresenta fatto
+O non mi rappresenta affatto
+In uno stato liquefatto
+Cerco un contratto
+Ma mi sparo dieci colpi
+Perchè qui ti legano i polsi
+E aspettano che crolli
+Perchè non c’è mafia più grande dello Stato se si parla di soldi
+<mark data-expl="La notizia a cui si riferisce riguarda il caso di Mario Roggero, il gioielliere di Grinzane Cavour (Cuneo) che nell'aprile 2021 sparò e uccise due dei tre rapinatori che avevano assaltato il suo negozio e minacciato la famiglia">Sparo ai ladri
+E poi entro tra gli imputati</mark>
+Ormai ci siamo abituati
+Ma soprattutto dimenticati
+Di cosa siamo diventati
+Un popolo di disperati
+Per ogni cosa giudicati
+Perennemente influenzati
+Per niente interessati
+Ai diritti umani negati
+Ridono di me mi consolo con lo champagne
+Mando il cazzo su whatsapp
+Ti strappo quei collant
+Nella mia mastercard
+Ci sono più 0 di Elon Musk
+Anche il più coraggioso ha paura di se stesso
+Non sono mai stato onesto
+Infatti mi detesto
+E mi sento fuori contesto
+In questo ambiente molesto
+Dico basta corruzione una mazzetta e vengo eletto
+Scusate se mi intrometto
+Ma io sono perfetto
+E in confronto a me sei un insetto
+Che schiaccio e getto
+Morto nel gabinetto
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Trust Who?</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Trust Who?</h1>
+
+    <pre>
+<strong>(STROFA 1, 16 BARRE)</strong>
+Arriva il momento della crocifissione
+L’orologio della stazione
+Segna l’ora della disperazione
+Sono in depressione
+Non ho niente da fare e vado a troie
+Aumentate la prostituzione
+Fumo qualsiasi colore
+Avere un Range Rover
+È sempre stata la mia ossessione
+Non conta la mia opinione
+Ancora una manifestazione
+Ma siamo fascisti, lo dite in continuazione
+Mi sento in soggezione
+Non sono esperto del settore
+Per questo non continuo la narrazione
+Perchè è inutile se mi prendete per un coglione
+
+<strong>(STROFA 2, 16 BARRE)</strong>
+Dicono di avere pazienza
+Ma nessuno sente la mia assenza
+Io sento la tua essenza
+Quindi uso la violenza
+Questa volta in pugno non diventa una carezza
+Tiro alla massima potenza
+Una testata a questa credenza
+Perché non sarò mai all’altezza
+Di questo ho la certezza
+Non seguo la tendenza
+Di fisica ho solo la presenza
+<mark data-expl="È un noto imprenditore milanese, ex titolare della Gintoneria di Davide, un locale molto in voga a Milano. È stato recentemente al centro delle cronache per vicende giudiziarie legate ad accuse di sfruttamento della prostituzione e spaccio di sostanze stupefacenti all'interno del suo locale">Gestisco locali come Lacerenza</mark>
+I miei guadagni in pendenza
+Nono sono connesso è  sbagliata la frequenza
+Io ho almeno la decenza
+Di ammettere la mia demenza
+
+<strong>(STROFA 3, 16 BARRE)</strong>
+Ho una paralisi del sonno
+Ho rivisto mio zio morto
+Non mi siedo composto
+Chiavo questa di Saronno
+Bevo amaro Disaronno
+Scrivo e non mi fermo un secondo
+Voglio una folla che mi acclama
+E una donna che mi ama
+Mezzo italo-brasiliana
+Figa, soldi e fama
+La vita perfetta
+La vita che mi aspetta
+Sputo 64 barre
+Io mi abbasso le mutande
+Scrivo 64 rime
+Io mi faccio le tua amiche
+
+<strong>(STROFA 4, 16 BARRE)</strong>
+Non mi fido di nessuno
+Predico il mio futuro
+Tiro sù tipo aspirapolvere
+Tu non ti sai evolvere
+Non vado per le lunghe
+Non mi interessano le lingue
+Ho imparato a farli, spenderli e rifarli
+La mia vita sembra un fantasy
+Divento profondo dopo qualche angelo azzurro
+Poi però tolgo il disturbo
+Questo orologio mi consola
+Tiro fuori la stagnola
+Arrotondo con la coca
+Mi dice che è troppo poca
+La divido con la Visa
+<mark data-expl="Lisa è una canzone dei Club Dogo pubblicata nell'album del 2014 intitolato Non Siamo Più Quelli Di Mi Fist.  Il brano racconta la storia di una giovane donna che affronta una vita difficile, caratterizzata da abusi, traumi familiari (il padre che beve) e la ricerca della sopravvivenza, finendo per prostituirsi. La canzone ne descrive la resilienza e la lotta contro le avversità, sottolineando la sua promessa a sé stessa che le cose miglioreranno">Qui davanti ho un’altra Lisa</mark>
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

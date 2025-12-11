@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Intro</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Scusate se esisto (INTRO)</h1>
+
+    <pre>
+<strong>(RITORNELLO)</strong>
+Maledico il giorno del mio compleanno
+Sogno il mio cadavere appeso senza volto
+Dopo essermi sparato un colpo
+Solo per vedere la reazione dal paradiso
+Chi piange veramente o chi ride all’infinito
+
+<strong>(STROFA 1, 32 BARRE)</strong>
+<mark data-expl="Daiv è nato il 4 luglio 2008.">Sono nato il giorno della Liberazione</mark>
+Liberazione da chi? Da me stesso
+Mi voglio levare di mezzo, adesso
+Prendete questo come atto di distruzione
+Magari qualcuno di voi andrà in confusione
+Mi sono costruito con le mie mani la prigione
+Ma il rap è stata una sorta di illuminazione
+Oppure sono i fari di questo furgone
+Che sto andando a colpire con il mio scooterone
+Sento che qualcosa sta cambiando
+Non pensare che succede se non ci stai provando
+E il destino ti fotte pure quando stai pregando
+Sto parlando a chi ascolta senza mai fermarsi
+<mark data-expl="Daiv nel 2021 si è operato per epilessia. In queste barre racconta dei trattamenti psicologici ricevuti prima dell'intervento, durante i quali gli veniva chiesto anche se avesse mai pensato di ammazzarsi. Inoltre descrive la vergogna con cui conviveva a causa della malattia">All’ospedale mi avevano chiesto “Hai mai pensato di ammazzarti?”
+E io risposi “No ma che cazzo di domande”
+Convivevo con una malattia, un cervello più grande
+Quando venivano le crisi giravo da un’altra parte
+Per nascondermi per sempre dagli occhi della gente
+(Ehi ma che cazzo sta facendo quello?)
+Per cercare qualcuno che mi capiva
+O solo che mi alzasse l’autostima
+Inutile come i referti dell’urina
+Cinque anni dopo la risposta è la stessa di prima</mark>
+Ti credi un santo? Bravo, fatti un altarino
+Sei instabile pure più del mio destino
+Ho perso il senno in un letto qualunque
+Tra chi mi finge rispetto e chi mi punta le unghie
+Ormai vale tutto e niente
+Vita e morte? Stesso prezzo, solo gente indifferente
+Non credo più a niente, nemmeno a chi prega
+Il mondo è un videogioco, ma nessuno rigioca
+La notte non consola, la mente esplosa
+
+<strong>(RITORNELLO)</strong>
+Maledico il giorno del mio compleanno
+Sogno il mio cadavere appeso senza volto
+Dopo essermi sparato un colpo 
+Solo per vedere la reazione dal paradiso 
+Chi piange veramente o chi ride all’infinito
+
+<strong>(STROFA 2, 32 BARRE)</strong>
+Sto bene nel mio posto
+Non importa niente a nessuno
+Dell’amore non ho mai provato l’ebbrezza
+Ma non farebbe schifo qualche carezza
+Attendo quel giorno, accadrà un domani
+Sempre se non vengo travolto da un camion, domani
+Alle medie mi masturbavo sulla mia compagna di banco
+Diceva che ero suo marito, ma ne aveva altri quindici in giro
+<mark data-expl="Daiv fa riferimento al film del 2011 &quot;I Guardiani del Destino&quot">Arrendiamoci al Grande Piano
+Sono io il capo dei Guardiani del Destino</mark>
+Però vorrei sapere chi è che controlla il mio
+Se cerchi amore vai altrove, qui c’è solo disprezzo
+Benvenuto nell’album di chi non è mai stato se stesso
+(Questo pazzo mi ha toccato senza consenso)
+<mark data-expl="Daiv si riferisce allo scandalo dell'agosto 2025, in cui un medico chiese a una paziente 23enne di togliersi il reggiseno, dicendo che così sarebbero stati tutti felici.">Non ho peli sulla lingua e se li ho non sono i miei
+Mi rivolgo alla ragazza dal medico, se non si fosse compreso
+Se ti togli il reggiseno, ci fai felici</mark>
+Probabilmente non ti si fila neanche un obeso
+La mia vita è in bianco e nero come quella Dolce di Fellini
+Non so cosa sia un legame intenso, come il caffè che costa più dell’incenso
+In chiesa si fuma erba troppo spesso
+(La suora Luana 
+Prima vendeva Marijuana)
+Uso questo rap come forma di speculazione
+Chi si abusa di bambini ma non va bene arrivare all’eiaculazione
+Parlo di chi di solito serve la funzione
+Il punto di riferimento di questa finzione
+Ma onestamente me ne sbatto perché mi porta all’esasperazione
+Come il professore durante la prova di evacuazione
+Non sono proprio ben visto
+E se vi chiedete il motivo per cui insisto
+Io risponderei soltanto: “Scusate se esisto”
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

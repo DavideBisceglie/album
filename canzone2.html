@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Apatico Freddo Insensibile</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Apatico Freddo Insensibile</h1>
+
+    <pre>
+<strong>(RITORNELLO)</strong>
+Non vengo dalla strada
+Non voglio una vita mala
+Non sono come quei rapper
+Prima del successo con un euro in banca
+Apatico, freddo, insensibile
+Cerco di fare sempre il meno possibile
+Per diventare l’uomo invisibile
+Nel nuovo rap mi fanno responsabile
+Per la musica italiana sono indispensabile
+(Daiv smettila, cazzo, sei insopportabile)
+
+<strong>(STROFA 1, 52 BARRE)</strong>
+Non appartengo, non ci tengo
+Se prometto non mantengo
+Sono appagato quando vedo il telegiornale
+Ogni volta che guardo un maiale
+Noto che è sempre più simile a Paola Barale
+Con sembianze sempre più umane
+Questo mondo marcio andrà tutto a puttane
+<mark data-expl="Nel giugno del 2012, nell'ambito dell'arresto di alcuni dipendenti Mediaset coinvolti in un giro di spaccio, vennero pubblicate alcune intercettazioni telefoniche in cui veniva citata:
+
+
+Mo ti dico una cosa, guarda che Mediaset…. se ti blindano, se la cantano. È normale. Lo rivelano… Non gli puoi neanche dare dell'infame. L'amico mio ha preso 12 anni di galera perché lavorava con Maurizio Costanzo. Davide Caffa, lui gli dava la barella… alla Barale, a Costanzo, ad ogni Buona Domenica… gli dava due etti e mezzo. Gliela pagavano profumata proprio… è successo… e ha preso dodici anni.">Lavori da Mediaset con uno stipendio madornale
+Ti blindano poi cantano, é normale
+Non gli puoi neanche dare dell’infame
+Dodici anni per un amico che ha spinto la barella
+Profumata al top girava anche a Costanzo quella
+Due etti e mezzo ogni Buona Domenica </mark> 
+E dovrei anche sentirmi la predica?
+La mia vita è una fiction, a puntate
+Quanto puntate sulla mia morte l’indomani?
+Sono stato in ospedale
+Più meno tre settimane
+Sperando di diventare finalmente normale
+Mi completa la tristezza della gente
+Lo stress, anche se fumi le sigarette
+Fumare fa male, smetti subito
+Sta scritto sul pacchetto sopra la foto di un obeso
+Magari senza un braccio o con il cazzo all’indietro
+Penso sia un controsenso mentre vedo shippare borse in metro
+Quando sono seduto con la vecchietta che aspetta dietro
+Ringrazio chi mi sostiene più del mio scheletro
+Io della vita non ci ho capito un cazzo
+Da grande ti presenti sotto casa con un mazzo
+Ma il giorno dopo la vedi fuori con un altro
+Anche noi però facciamo peggio, non sono pazzo
+Tipo quando vado da mia moglie, la stupro, la sparo e poi mi ammazzo
+Quando intervistano i vicini del palazzo
+“Era sempre sorridente, proprio un bravo ragazzo”
+Non so se mi sta più sul cazzo
+Ferragosto o capodanno
+Si muore più d’invidia che d’infarto
+<mark data-expl="Daiv si riferisce a chi lo accusava di essere troppo timido e estroverso e adesso che sta urlando nessuno lo ascolta">Sei troppo timido, parli troppo a bassa voce
+Ora urlo ma mi risponde solo l’eco</mark>
+Solo le montagne sono più grandi del mio ego
+Più mi odiate, più mi sego
+Pure Chat GPT non vuole più scrivermi
+Ho litigato pure col tipo del delivery
+Se dovesse provare a colpirmi Cupido
+Sbaglierebbe mira ed esploderebbe un palloncino
+Sono il primo a dire che Daiv è un fallito
+Chiunque lo ascolti è un vecchio rimbambito
+Ancora prima di iniziare è un rapper già finito
+Non cerco rispetto, lo brucio
+Ho smesso di dire “giuro”
+Qua tutti santi, finché non ti devono un euro
+Poi spariscono come il fumo sull'aereo
+
+<strong>(RITORNELLO)</strong>
+Non vengo dalla strada
+Non voglio una vita mala
+Non sono come quei rapper
+Prima del successo con un euro in banca
+Apatico, freddo, insensibile
+Cerco di fare sempre il meno possibile
+Per diventare l’uomo invisibile
+Nel nuovo rap mi fanno responsabile
+Per la musica italiana sono indispensabile
+(Daiv smettila, cazzo, sei insopportabile)
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

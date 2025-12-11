@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Folle Genio</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Folle Genio</h1>
+
+    <pre>
+<strong>(STROFA 1, 79 BARRE)</strong>
+Per me il vero amore
+È l’effetto di un cannone
+Sono un genio o sono un coglione?
+Non guardo i porno, non mi appagano
+Piuttosto preferisco dieci ragazze che mi amano
+Ma dato che non c’è neanche una il problema non sussiste
+Meglio comunque che eccitarsi per qualcosa che non esiste
+<mark data-expl="Davide De Luca, conosciuto professionalmente come Gemitaiz, è un rapper italiano">Rinnego il mio nome perchè mi chiamo come Gemitaiz</mark>
+<mark data-expl="Il bite è una mascherina, simile al paradenti che portano i pugili, che viene portata soprattutto di notte, in grado di creare una barriera protettiva tra le due arcate dei denti, Daiv a causa di uno svenimento all'età di 9 anni, ha perso il dente davanti che li è stato riattaccato e nel tempo si è storto">Non sono un pugile ma metto il bite
+Perchè ho il dente storto senza fare Muay Thai</mark>
+Io non ascolto quel fallito di Tananai
+Tutto a posto 
+Ma non posso
+Ho l’odore dell’erba addosso
+Inchiodo la macchina su un dosso
+Preferisco avere un rimorso
+Che averti rimosso
+Faccio un altro sorso
+Poi dritto nel cesso
+Sputo dentro il riflesso
+Sarà anche senza polso
+Ma qua nessuno è fesso
+Sotto di me c’è il vuoto io lo fisso
+Per quando cadrò in basso
+Basta poco per un tuffo
+Mi sento perso
+Dopo un passo falso
+Mi sveglio e dico 
+“Cazzo sono ancora vivo”
+Dono il mio sperma come se facessi volontariato 
+Per evitare che uno come me abbia procreato
+Così da non avere nel mondo un altro ritardato
+Ma la verità c’è l’abbiamo sotto il naso
+Verrò cacciato come Checco in Quo Vado
+Io vedo di rado
+Gente che ride alle battute di Colorado
+O chi crede ai misteri di Quarto Grado
+Io non parlo bene neanche l’italiano 
+Non cerco la pace, cerco il pretesto
+Più mi conosci, più pensi che scherzo
+Spero che questo mare possa affogarmi
+<mark data-expl="Il delitto di Avetrana è un caso di omicidio avvenuto il 26 agosto 2010 ad Avetrana, in provincia di Taranto, che ha visto vittima la quindicenne Sarah Scazzi, strangolata dalla cugina Sabrina Misseri">E sparire come è successo a Sarah Scazzi</mark>
+<mark data-expl="Matteo Paiella è un tiktoker, runner romano, tifoso della Roma, famoso per aver perso 64 kg correndo (noto come Forrest Gump di Casalotti)">Bevo troppo e inizio a parlare come Matteo Paiella</mark>
+Me ne ritorno in ambulanza disteso in barella
+Hanno letto sta canzone adesso sono in caserma
+C'era la foto del duce al posto di Mattarella
+Gioco una sestina al lotto e mi sbatto una modella
+Vorrei andare in cella
+Solo per conoscere Turetta
+E usare questa beretta 
+La mia tipa non si fa la piega
+Ma mi fa un sega
+Mi freddo in giardino
+Bevendo detersivo
+Fumo la cenere del camino
+Mi appoggio sul cuscino
+<mark data-expl="Daiv si riferisce a Pino Daniele">E vorrei svegliarmi accanto a Pino</mark>
+Dormo con un ghiro
+Ho il cazzo ad uncino
+Mi butto nel cestino
+Della plastica e alluminio
+Sputo dallo spioncino
+Se vedo bussare Clementino
+Io non respiro
+Fino al giorno del rilascio di Schettino
+La vita fa schifo
+Come il mio rap che è finto e finito
+Mi viene in mente mia cugina quando ha abortito
+E del bambino che non ha mai accudito
+A me passa l’appetito
+Per questo mi trovi denutrito
+E un filino dimagrito
+Nonostante tutta la merda che ho inghiottito
+Ho il fegato bollito
+E il cervello rimpicciolito
+Faccio pace con i miei fantasmi
+Loro almeno non fingono amori falsi
+C’è chi sogna una villa, io solo dormire
+Ma non puoi riposare se non sai più morire
+
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

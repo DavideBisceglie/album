@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Orgie Col Diavolo</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Orgie Col Diavolo</h1>
+
+    <pre>
+<strong>(STROFA 1, 16 BARRE)</strong>
+In discoteca puzzo di marijuana
+Ti vuoi fare il mio amico, bella puttana?
+No, vai via sono occupata!
+E che cazzo me ne frega che sei cubana?
+Penso a te davanti agli occhi miei come Ivana
+Spagna dove sei stata per fare la maiala
+Perché lì le troie non prendono lo xanax
+<mark data-expl="Figura retorica che consiste in un graduale passaggio da un concetto a un altro espressivamente sempre più intenso (per es.: Italia è suta corsa da Carlo, predata da Luigi, sforzata da Ferrando e vituperata da’ Svizzeri, Machiavelli), oppure nella disposizione dei termini di una frase in ordine crescente di valore (per es.: quivi sospiri, pianti e alti guai risonavan nell’aere sanza stelle, Dante).">Della mia vita sei stata il climax</mark>
+Per questo motivo che inghiotto una katana
+C’è una coincidenza strana
+Il papa va a puttane cinque volte a settimana
+Amarcord come Sarah
+Due sorsi e un tiro finisco dritto in bara
+Mi vedrai con un daytona
+Se questa merda funziona
+Potrò suonare insieme al Volo all’Arena di Verona
+
+<strong>(RITORNELLO)</strong>
+La notte chiama
+Ballo coi demoni, fumo la fama
+Se cerchi amore, qua non si trova
+Solo corpi e peccati, la mia prova
+
+<strong>(STROFA 2, 16 BARRE)</strong>
+Ho un casino nella mia testa
+Il mio funerale sarà una festa
+Arrivo al milione poi mi schianto con la Tesla
+Dopodichè accendete una lanterna
+I soldi sono l’unica cosa che mi interessa
+Ho una crisi d’astinenza
+Ti presento la pischella
+Dici che ha una bella frangetta
+Vorresti strapparle la maglietta
+Poi portarla in una piazza deserta
+Vado a ballare al fresco
+Non seguo il progresso
+Ma cerco il pretesto
+Ho il cuore spento
+Infatti penso al decesso
+In una camera d’albergo
+
+<strong>(RITORNELLO)</strong>
+La notte chiama
+Ballo coi demoni, fumo la fama
+Se cerchi amore, qua non si trova
+Solo corpi e peccati, la mia prova
+
+<strong>(STROFA 3, 16 BARRE)</strong>
+In ogni festa so già come finirà
+Lei vuole Dio, io voglio il cash
+Mi fanno il terzo alcoltest
+Tra poco sentirai bang bang
+Ne carico due sul mio Benz
+Che mi fanno la pole dance
+Mi servo by myself
+Ho creato il mio brand
+Sarò sempre più Stronger, Kanye West
+Sono un alieno arrivano i Man in Black
+Faccio soldi come 21 al blackjack
+Li tengo tutti contati in un file excel
+E mi sento un po’ sad
+Se guardo No Other Land
+Corro su sta scena non mi fermo come Forest
+C’è Tina che mi canta Simply The Best
+
+<strong>(RITORNELLO)</strong>
+La notte chiama
+Ballo coi demoni, fumo la fama
+Se cerchi amore, qua non si trova
+Solo corpi e peccati, la mia prova
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

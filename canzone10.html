@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Il Rappresentante Di Classe</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Il Rappresentante Di Classe</h1>
+
+    <pre>
+<strong>(STROFA 1, 16 BARRE)</strong>
+Non escludo il ritorno 
+Come chi spera in quello di chi bruciava gli ebrei nel forno
+Voglio abbandonare questo mondo
+Ma non escludo il ritorno 
+Spero di cadere per strada in un fosso
+Così vengo risarcito per le ferite che ho addosso
+Il pirata che t’ha investito è moralmente scosso
+Ha spezzato la tua vita come ogni tuo osso
+Deciderò che sarà il tempo di cadere
+Per diventare finalmente cenere
+Almeno posso entrare in corpo 
+E farti stare male anche da morto
+Questa parte l’ho scritta in un momento di sconforto
+Mentre la fune continua a sollevarmi dal collo
+Sono un fallito e ho avuto anche un tracollo
+Ma vivo la bella vita coi soldi dell’ultimo colpo
+
+<strong>(RITORNELLO)</strong>
+Rappresento la nuova scena del rap italiano
+Con la follia di Cobain e la classe di Celentano
+Mi masturbo sulle foto di Sarah Toscano
+Tu vo’ fa l’americano
+Ma sei solo un decerebrato
+Il fondo è così profondo che sono il primo ad averlo toccato
+Quindi non mi resta che rifare tutto daccapo
+
+<strong>(STROFA 2, 16 BARRE)</strong>
+Mi prendono per il collo, sbattendomi per terra
+Ridendo, dicono “abbiamo trovato il Messia sceso in Terra”
+Pensano che sia il primo a volere la guerra
+Ma spero sia la volta buona per finire sotto terra
+Io mi punterei in testa una balestra
+Dopo una nottata con una ventenne serba
+Brava sì… ma ancora un po’ troppo acerba
+Colpa mia, le ho dato troppa erba
+Sono il primo che afferma: questo disco è la conferma
+Che con la musica è meglio che io smetta
+Non si sentirà sicuro la mia assenza
+Ogni rima di questo disco è orrenda
+Non esiste un verso che non offenda
+E qualsiasi canzone è tremenda
+Se lo ascolti ti porterà alla demenza
+Ma capirete troppo tardi chi è alla mia altezza
+
+<strong>(RITORNELLO)</strong>
+Rappresento la nuova scena del rap italiano
+Con la saggezza di Marra e la droga di Califano
+Diventerò cieco per colpa di Sarah Toscano
+Tu vo’ fa l’americano
+Ma sei solo un decerebrato
+Il fondo è così profondo che sono il primo ad averlo toccato
+Quindi non mi resta che rifare tutto daccapo
+
+<strong>(STROFA 3, 16 BARRE)</strong>
+Ficco il cazzo dentro il vaso di Pandora
+Sono sicuro che questo pezzo subirà una censura
+Ma tu ti stai bucando, è la quarta puntura
+Chiedo soldi e non faccio la fattura
+All’occupazione mi presento in camicia nera
+Per me quelli della Flotilla possono marcire in galera
+Ho puntato 5 euro sul ritorno di Cristo sulla Terra
+Ma conosco gente che scommetterebbe sulla guerra 
+La quota della vittoria dell’Ucraina 
+È più alta del prezzo della cocaina
+Facciamo concerti per raccogliere fondi
+Ma la vita non vale meno dei soldi
+Non volevo fare un disco politico
+Infatti questo è senso civico
+Il fondo è così profondo che sono il primo ad averlo toccato
+Quindi non mi resta che rifare tutto daccapo
+
+
+<strong>(SKIT)</strong>
+In quanto mi sto per gufarmi, sarò il prossimo rappresentante anche quest’anno.
+Per forza, sto facendo un audio proprio sul gruppo classe, perché io inizio a far propaganda.
+Si ora, ora sono in audio, eh niente ragazzi io.
+Vi vengo a trovare a casa se non lo votate.
+Ecco esatto, grazie Matti, poi mi sembra di aver fatto un buon lavoro l’anno scorso, spero che sia stato molto apprezzato. Spero che tutti vi siete trovati a vostro agio sotto il mio potere.
+Prometto un pullman di puttane. Comunque, aspetto le votazioni perchè io mi ricandiderei quindi ora metterò un sondaggio che indicherà mi voterai si e chi non vota fa la fine di Charlie Kirk, quello l’attivista americano.
+No, fa la fine di Matteotti
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

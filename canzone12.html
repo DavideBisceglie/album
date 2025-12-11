@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>m4tur0</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>m4tur0</h1>
+
+    <pre>
+<strong>(STROFA 1, 64 BARRE)</strong>
+Cristi al collo che finiscono sui muri
+Non venite a fare i gufi
+Piuttosto spegni le luci
+È uscito che muoio domani sui tarocchi
+Non che me ne vergogni
+Ma anche da fatto riconoscerei i tuoi occhi
+Bellissimi più di qualsiasi cosa mi circondi
+Anche d’estate io porto la neve
+Voi siete le nuove leve
+Che non sapete far del bene
+Mi dicono “abbi fede”
+Quindi pianto questo seme
+Ho troppo alcol nelle vene
+Di vita qualche mese
+Massì cazzo mene
+Sono ludopatico, fumo e bevo
+Ho tutti i difetti e neanche un pregio
+Non credo in Dio perché non credo in me stesso
+T'immagini quanto sarebbe bello
+Se ora mi accendessi uno spinello? 
+Neanche i miei orologi possono fermare il tempo
+Voglio quei soldi adesso
+Ho visto la morte in faccia 
+Ci siamo fatti una canna
+Ho mille sogni chiusi dentro un pacchetto di Camel
+Li fumo piano finché non diventano travel
+Sto in classe ma sembro in tour
+Con la penna faccio boom boom boom
+<mark data-expl="Le finest pins per cappelli sono spille o fermagli di alta qualità, spesso smaltati o decorati con perline e strass, che fungono da accessori decorativi. Sono disponibili in una vasta gamma di stili, dai design vintage e da collezione a quelli moderni e personalizzati">Sul cappello la Finest Pins</mark>
+Il banco è la mia drum machine
+La prof mi guarda male tipo “sei clean?”
+No ho solo il cervello in delay
+Come una traccia senza replay
+Non cresciuto ma cresciuto male
+La vita è uno spinello senza filtro
+Sei un tipo obiettivo?
+Allora inquadrami sto cazzo
+<mark data-expl="Hot Wheels offre una vasta gamma di veicoli pressofusi e set di piste, dalle auto base della linea principale ideali per giocare, a modelli premium e dettagliati ricercati dai collezionisti seri. La linea di prodotti si estende a grandi playset, auto telecomandate e merchandising a tema, disponibili presso i principali rivenditori e negozi online">Ti carico su Bugatti, ma è un Hot Wheels</mark>
+Parli come se avessi i super-skillz
+Are u s3rious? Are u craz¥?
+Non ci resta che piangere, il tuo flex vale meno di un fiorino
+Lo puccio come un cappuccino 
+Poi tolgo il preservativo
+Mi sveglio con l’ansia e sparisco dal vivo
+Glieli faccio cadere e perde anche i sensi
+Sono come Sinner faccio dritti e rovesci 
+Scarico la droga sotto casa di Renzi
+Non vuoi sc0pare e la cannabis la disprezzi
+Cosa sono qui a fare, sei all’antica? Allora ti pagherò in sesterzi
+Non seguo questa moda
+Di fare soldi con la droga
+Rock n’roll, whiskey e soda
+Questi rapper non sanno stare in coda
+Aspettano che la bomba esploda
+Io lo faccio in cielo come una supernova
+Spero questo giorno sia speciale
+Non lasciatemi cantare
+La mia vita sta per svoltare
+Oppure andrà a puttane
+Mi sono travestito
+E anche sostituito
+Scucito e ricucito
+Non mi sono divertito
+A vedere svanire il sogno che non ho esaudito
+    </pre>
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>

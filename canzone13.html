@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Pistola Di Cechov</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      background: #f7f7f7;
+    }
+
+    /* AREA TESTO */
+    .lyrics-container {
+      width: 60%;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    mark {
+      background: #ffea62;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    mark:hover {
+      background: #ffe23b;
+    }
+
+    /* SIDEBAR SPIEGAZIONI */
+    .sidebar {
+      width: 40%;
+      background: white;
+      border-left: 2px solid #ddd;
+      padding: 30px;
+      box-sizing: border-box;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .placeholder {
+      color: #777;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="lyrics-container">
+    <a href="index.html">← Torna all'album</a>
+    <h1>Pistola Di Cechov</h1>
+
+   <pre>
+<strong>(STROFA 1, 16 BARRE)</strong>
+Ho un carattere di merda, questo è il mio font
+C’è qualcuno che ancora critica il mio flow
+La mia aspirazione è diventare un gigolò
+Il tuo ragazzo ucciderò
+Lo odierò
+Finchè vivrò
+Perchè non mi innamorerò
+Tutte le donne che incontrerò
+Tutte presto lascerò
+Mi vergognerò
+Il giorno che ti rivedrò
+Quando mi dirai “quel bastardo il cuore mi spezzò”
+Sono un po’ all’antica, un po’ retrò
+Io non ti ascolterò
+Ma mi condannerò
+Sul mio petto questo coltello affonderò
+
+<strong>(RITORNELLO)</strong>
+E quando sentirai lo sparo non chiederti perché
+La pistola prima o poi lo fa per me
+Assumo la polvere come un bebè
+Insieme a qualche alcolico dentro il privè
+Anche se questa roba è demodè
+<mark data-expl="Daiv si riferisce a tRaSh caBareT, una canzone di Thasup del suo terzo album sFaCioLaTe miXTaPe">Non è musica ma trash cabaret</mark>
+Io diventerò il re
+Ti impressiono come Monet
+Questa pistola non sbaglia: il bersaglio siamo io e te
+E questa traccia è il colpo adesso sai perché
+
+<strong>(STROFA 2, 16 BARRE)</strong>
+Cambierò, ti giuro
+Ti chiamerò, sicuro
+Io che sono un immaturo
+Sbatto la testa contro il muro
+Perchè sono insicuro
+Aspetto questa cifra
+Mi smezzo questa sizza
+<mark data-expl="Daiv si riferisce all'album di Zucchero del 1989, chiamato proprio Oro, Incenso e Birra">Io porto oro, incenso e birra</mark>
+Su queste banconote io ci metto la firma
+Non ho mai fatto finta
+La sabbia va nella clessidra
+Io mi punto questo mitra
+C’è qualcuno che bisbiglia
+Sta bussando la finanza
+Quindi chiudo questa barra
+Come se fosse una canna
+
+<strong>(RITORNELLO)</strong>
+E quando sentirai lo sparo non chiederti perché
+La pistola prima o poi lo fa per me
+Assumo la polvere come un bebè
+Insieme a qualche alcolico dentro il privè
+Anche se questa roba è demodè
+<mark data-expl="Daiv si riferisce a tRaSh caBareT, una canzone di Thasup del suo terzo album sFaCioLaTe miXTaPe">Non è musica ma trash cabaret</mark>
+Io diventerò il re
+Ti impressiono come Monet
+Questa pistola non sbaglia: il bersaglio siamo io e te
+E questa traccia è il colpo adesso sai perché
+
+<strong>(STROFA 3, 16 BARRE)</strong>
+E quando fumo troppo mi si dilata anche l’iride
+Tu eri la mia dea tipo Iside
+Le nostre foto ripide
+Le conversazioni rigide
+Dicevi che eri al limite
+<mark data-expl="Altro riferimento musicale, il brano portato a Sanremo 2021 da Noemi">Ricordo ancora quella sera come Glicine</mark>
+La pistola di Cechov serve in ogni capitolo
+Del nostro tu eri il titolo
+Mi sento in pericolo
+A bordo del mio veicolo
+Siete dei falsi, è ridicolo
+Come tutti quelli del mondo dello spettacolo
+Come Rovazzi io adesso vado a comandare
+Ora che ho fatto i milioni mi offrono da mangiare
+Ora che ho fatto i soldi mi vieni anche a cercare
+Io che ho dimenticato cosa voglia dire amare
+
+<strong>(RITORNELLO)</strong>
+E quando sentirai lo sparo non chiederti perché
+La pistola prima o poi lo fa per me
+Assumo la polvere come un bebè
+Insieme a qualche alcolico dentro il privè
+Anche se questa roba è demodè
+<mark data-expl="Daiv si riferisce a tRaSh caBareT, una canzone di Thasup del suo terzo album sFaCioLaTe miXTaPe">Non è musica ma trash cabaret</mark>
+Io diventerò il re
+Ti impressiono come Monet
+Questa pistola non sbaglia: il bersaglio siamo io e te
+E questa traccia è il colpo adesso sai perché
+</pre>
+
+  </div>
+
+  <div class="sidebar" id="explanation-box">
+    <p class="placeholder">Clicca una barra evidenziata per vedere la spiegazione 🔍</p>
+  </div>
+
+  <script>
+    const marks = document.querySelectorAll('mark');
+    const box = document.getElementById('explanation-box');
+
+    marks.forEach(mark => {
+      mark.addEventListener('click', () => {
+        const text = mark.getAttribute('data-expl');
+        box.innerHTML = `<h2>Spiegazione</h2><p>${text}</p>`;
+      });
+    });
+  </script>
+
+</body>
+</html>
